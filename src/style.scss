@@ -1,0 +1,18 @@
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+
+.sbird-attached-images .sbird-attached-images__item {
+	padding: 0;
+	margin: 0 0 15px 0;
+}
+
+.sbird-attached-images .sbird-attached-images__item img {
+	height: auto;
+	max-width: 100%;
+	margin: 0 auto;
+	display: block;
+}
